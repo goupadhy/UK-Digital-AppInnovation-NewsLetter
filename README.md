@@ -44,11 +44,11 @@ We hope that these resources will help you innovate and address the real-world n
  ### 📺 Latest YouTube Videos
     
 <!-- YOUTUBEPOWER:START -->
+- [Streamlining releases at scale with #PowerPlatform](https://www.youtube.com/shorts/GetbB1G1kc4)
 - [Lifetime Products empowers employees with custom agents | Who’s Using Copilot Studio?](https://www.youtube.com/watch?v=5HrA0y-ZGLg)
 - [Building enterprise apps fast with Power Platform | EP21 | Keeping It Real](https://www.youtube.com/watch?v=uHswcKfG19U)
 - [Copilot Agent Kit: See Every Agent in Your Tenant with Agent Inventory](https://www.youtube.com/watch?v=dRjX38eNynY)
 - [Copilot Agent Kit: Find and Fix Agent Problems with Agent Debugger](https://www.youtube.com/watch?v=RHPn2VVj-2g)
-- [How Black Hills Energy Saved $300,000 with Power Platform!](https://www.youtube.com/shorts/ZV9S9z6-qZg)
 <!-- YOUTUBEPOWER:END -->
 
 ##  Featured Content for Github
