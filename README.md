@@ -79,11 +79,11 @@ We hope that these resources will help you innovate and address the real-world n
 <!-- BLOGAPPMOD:END -->
 ### 📺 Latest YouTube Videos
 <!-- YOUTUBEAPPMOD:START -->
+- [Understanding Database Savings Plans](https://www.youtube.com/shorts/5S84Oqr5XeQ)
+- [Simplify Database Troubleshooting with Database Agents | Data Exposed](https://www.youtube.com/watch?v=9GFsX1UwIQE)
 - [Mastering Azure AI Costs](https://www.youtube.com/shorts/qBRcY-N519o)
 - [Your AI Agent Recommended a Ghost Product | Decision Point: A game for Postgres](https://www.youtube.com/shorts/S8F53Oi3St0)
 - [Observability in Database Hub in Fabric for free, now generally available | Data Exposed](https://www.youtube.com/watch?v=6BJ4939LTMI)
-- [Announcements across Microsoft SQL at Microsoft Ignite 2026 | Data Exposed](https://www.youtube.com/watch?v=q3_WWf1ptWI)
-- [Azure HorizonDB + VS Code: Your AI App Development Workspace](https://www.youtube.com/watch?v=6xNqWkvILMQ)
 <!-- YOUTUBEAPPMOD:END -->
 
 
