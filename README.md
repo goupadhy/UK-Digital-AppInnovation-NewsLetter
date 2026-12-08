@@ -25,11 +25,11 @@ We hope that these resources will help you innovate and address the real-world n
 
  
 <!-- YOUTUBECNA:START -->
+- [Introduction to the Customer Scenario](https://www.youtube.com/watch?v=ffIzLfEg2zQ)
 - [Fabric IQ: Ontology to Working Fabric Experiences](https://www.youtube.com/watch?v=K-Gvgb4MZx4)
 - [Understanding Database Savings Plans](https://www.youtube.com/shorts/5S84Oqr5XeQ)
 - [Simplify Database Troubleshooting with Database Agents | Data Exposed](https://www.youtube.com/watch?v=9GFsX1UwIQE)
 - [Mastering Azure AI Costs](https://www.youtube.com/shorts/qBRcY-N519o)
-- [Your AI Agent Recommended a Ghost Product | Decision Point: A game for Postgres](https://www.youtube.com/shorts/S8F53Oi3St0)
 <!-- YOUTUBECNA:END -->
 
 ##  Featured Content for PowerApps
