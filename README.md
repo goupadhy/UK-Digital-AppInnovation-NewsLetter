@@ -62,11 +62,11 @@ We hope that these resources will help you innovate and address the real-world n
 <!-- BLOGGITHUB:END -->
 ### 📺 Latest YouTube Videos
 <!-- YOUTUBEGITHUB:START -->
+- [Zurich reaches 93% Copilot adoption to better serve customers with Microsoft AI](https://www.youtube.com/watch?v=IMIa31XYip0)
+- [Prosper Global connects AI innovation to humanitarian impact with Microsoft Elevate](https://www.youtube.com/watch?v=N8lgsXbp0is)
 - [Telefónica Deutschland cuts operating costs by over 90% with Windows 365 Cloud Apps](https://www.youtube.com/watch?v=yoHOfhWnrMA)
 - [Vision to Value | LSEG&#39;s Ken Beinert on Finding the AI Efficiency Frontier](https://www.youtube.com/watch?v=hvNi0CNln14)
 - [Private offer enhancements in Microsoft Marketplace | Customer demo](https://www.youtube.com/watch?v=_bKZR7CJ8Ic)
-- [Private offer enhancements in Microsoft Marketplace | Partner demo](https://www.youtube.com/watch?v=REkZmdc2hYE)
-- [The New Industrialists | How AGCO Is Transforming Agriculture from the Factory to the Field](https://www.youtube.com/watch?v=RkipGir8n2I)
 <!-- YOUTUBEGITHUB:END -->
 ##  Featured Content for App Modernization
 ### 📝 Latest Blog Posts
