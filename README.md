@@ -44,11 +44,11 @@ We hope that these resources will help you innovate and address the real-world n
  ### 📺 Latest YouTube Videos
     
 <!-- YOUTUBEPOWER:START -->
+- [How to get agents ready to publish | EP07 | Agents Under Control](https://www.youtube.com/watch?v=KUc4HFVdBR8)
 - [From intern in Lagos to 3x #Microsoft MVP!](https://www.youtube.com/shorts/A1loLWjuR94)
 - [From Lagos intern to 3x Microsoft MVP | Tolu Sanwoolu | EP01 | Meet the Maker](https://www.youtube.com/watch?v=bp4FTRDoTwY)
 - [Streamlining releases at scale with #PowerPlatform](https://www.youtube.com/shorts/GetbB1G1kc4)
 - [Lifetime Products empowers employees with custom agents | Who’s Using Copilot Studio?](https://www.youtube.com/watch?v=5HrA0y-ZGLg)
-- [Building enterprise apps fast with Power Platform | EP21 | Keeping It Real](https://www.youtube.com/watch?v=uHswcKfG19U)
 <!-- YOUTUBEPOWER:END -->
 
 ##  Featured Content for Github
