@@ -79,11 +79,11 @@ We hope that these resources will help you innovate and address the real-world n
 <!-- BLOGAPPMOD:END -->
 ### 📺 Latest YouTube Videos
 <!-- YOUTUBEAPPMOD:START -->
+- [TypeScript, WARP &amp; Agents: What Changed](https://www.youtube.com/shorts/ejv4SdhvU2o)
+- [One model deployment to route them all](https://www.youtube.com/shorts/ZBoMZsgw2MM)
 - [Build locally, ship to Azure with the Azure SQL Database container | Data Exposed](https://www.youtube.com/watch?v=vSclC2HEMMU)
 - [Fixing AI&#39;s Knowledge Gap](https://www.youtube.com/shorts/_Vnu6k-NPRQ)
 - [Path to Production for Agents: Defining the Decision Boundary](https://www.youtube.com/watch?v=1MwdP7SNazg)
-- [Path to Production for Agents: Introduction to the Customer Scenario](https://www.youtube.com/watch?v=ffIzLfEg2zQ)
-- [Fabric IQ: Ontology to Working Fabric Experiences](https://www.youtube.com/watch?v=K-Gvgb4MZx4)
 <!-- YOUTUBEAPPMOD:END -->
 
 
