@@ -25,11 +25,11 @@ We hope that these resources will help you innovate and address the real-world n
 
  
 <!-- YOUTUBECNA:START -->
+- [Your Agent Is Only as Smart as Its Context](https://www.youtube.com/shorts/X6HzyE1chh8)
 - [TypeScript, WARP &amp; Agents: What Changed](https://www.youtube.com/shorts/ejv4SdhvU2o)
 - [One model deployment to route them all](https://www.youtube.com/shorts/ZBoMZsgw2MM)
 - [Build locally, ship to Azure with the Azure SQL Database container | Data Exposed](https://www.youtube.com/watch?v=vSclC2HEMMU)
 - [Fixing AI&#39;s Knowledge Gap](https://www.youtube.com/shorts/_Vnu6k-NPRQ)
-- [Path to Production for Agents: Defining the Decision Boundary](https://www.youtube.com/watch?v=1MwdP7SNazg)
 <!-- YOUTUBECNA:END -->
 
 ##  Featured Content for PowerApps
