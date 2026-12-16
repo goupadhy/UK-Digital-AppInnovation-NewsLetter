@@ -44,11 +44,11 @@ We hope that these resources will help you innovate and address the real-world n
  ### 📺 Latest YouTube Videos
     
 <!-- YOUTUBEPOWER:START -->
+- [From the sales floor to Agent Hack champion | David He | EP02 | Meet the Maker](https://www.youtube.com/watch?v=DQKO8iT2j24)
 - [Keeping It Real with Mark Wheeler!](https://www.youtube.com/shorts/H9A4S2_HjHI)
 - [Why do #Microsoft agent makers need to review guidance early?](https://www.youtube.com/shorts/Fi1vneKwBq0)
 - [Publish your agent | EP08 | Agent Academy Recruit NextGen](https://www.youtube.com/watch?v=mL2aAx01pTE)
 - [How to get agents ready to publish | EP07 | Agents Under Control](https://www.youtube.com/watch?v=KUc4HFVdBR8)
-- [From intern in Lagos to 3x #Microsoft MVP!](https://www.youtube.com/shorts/A1loLWjuR94)
 <!-- YOUTUBEPOWER:END -->
 
 ##  Featured Content for Github
