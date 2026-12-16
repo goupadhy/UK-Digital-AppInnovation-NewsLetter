@@ -25,11 +25,11 @@ We hope that these resources will help you innovate and address the real-world n
 
  
 <!-- YOUTUBECNA:START -->
+- [Ship an AI agent without leaving your terminal](https://www.youtube.com/shorts/k1drfIqwupI)
 - [Am I paying for a giant model I don&#39;t need?](https://www.youtube.com/shorts/1vYQMn2WH7U)
 - [Your Agent Is Only as Smart as Its Context](https://www.youtube.com/shorts/X6HzyE1chh8)
 - [TypeScript, WARP &amp; Agents: What Changed](https://www.youtube.com/shorts/ejv4SdhvU2o)
 - [One model deployment to route them all](https://www.youtube.com/shorts/ZBoMZsgw2MM)
-- [Build locally, ship to Azure with the Azure SQL Database container | Data Exposed](https://www.youtube.com/watch?v=vSclC2HEMMU)
 <!-- YOUTUBECNA:END -->
 
 ##  Featured Content for PowerApps
