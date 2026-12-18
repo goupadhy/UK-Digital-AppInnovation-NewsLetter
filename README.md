@@ -44,11 +44,11 @@ We hope that these resources will help you innovate and address the real-world n
  ### 📺 Latest YouTube Videos
     
 <!-- YOUTUBEPOWER:START -->
+- [How the agent review pane surfaces agent issues](https://www.youtube.com/shorts/SUuB3itVB6o)
 - [From brand manager to agent builder in 45 days | Amalia Howard | EP03 | Meet the Maker](https://www.youtube.com/watch?v=oLNzS65eCH4)
 - [Meet The Maker | EP02](https://www.youtube.com/shorts/woslSfJ31vE)
 - [Copilot Agent Kit: Evaluate and Compare AI Models with Model Assessment](https://www.youtube.com/watch?v=q89hCNZOCyE)
 - [From the sales floor to Agent Hack champion | David He | EP02 | Meet the Maker](https://www.youtube.com/watch?v=DQKO8iT2j24)
-- [Keeping It Real with Mark Wheeler!](https://www.youtube.com/shorts/H9A4S2_HjHI)
 <!-- YOUTUBEPOWER:END -->
 
 ##  Featured Content for Github
