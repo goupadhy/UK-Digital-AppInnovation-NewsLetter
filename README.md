@@ -44,11 +44,11 @@ We hope that these resources will help you innovate and address the real-world n
  ### 📺 Latest YouTube Videos
     
 <!-- YOUTUBEPOWER:START -->
+- [Building for impact with Power Platform | Geoff Ross | EP03 | Meet the Maker](https://www.youtube.com/watch?v=c4XR1iOJtZA)
 - [How admins can point #Microsoft makers to the right resources](https://www.youtube.com/shorts/TFn84UyKwrQ)
 - [How the agent review pane surfaces agent issues](https://www.youtube.com/shorts/SUuB3itVB6o)
 - [From brand manager to agent builder in 45 days | Amalia Howard | EP03 | Meet the Maker](https://www.youtube.com/watch?v=oLNzS65eCH4)
 - [Meet The Maker | EP02](https://www.youtube.com/shorts/woslSfJ31vE)
-- [Copilot Agent Kit: Evaluate and Compare AI Models with Model Assessment](https://www.youtube.com/watch?v=q89hCNZOCyE)
 <!-- YOUTUBEPOWER:END -->
 
 ##  Featured Content for Github
