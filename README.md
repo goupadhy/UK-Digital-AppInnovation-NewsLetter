@@ -79,11 +79,11 @@ We hope that these resources will help you innovate and address the real-world n
 <!-- BLOGAPPMOD:END -->
 ### 📺 Latest YouTube Videos
 <!-- YOUTUBEAPPMOD:START -->
+- [Path to Production for AI: Extending to Foundry for Greater Control](https://www.youtube.com/watch?v=z57aWhqqjXY)
 - [Avoid The AI Pilot Trap](https://www.youtube.com/shorts/IfbzZF7jCVI)
 - [GPT-6.3 Astra Goes GA, .NET Introduces IDecisionClient &amp; Azure Storage Updates](https://www.youtube.com/shorts/GiLHRIUOAzk)
 - [Path to Production for Agents: Who Owns the Agent When It Goes Wrong](https://www.youtube.com/watch?v=Bub-XNv5s1E)
 - [The First Audited SQL Server TPC-H Result in the Cloud | Data Exposed](https://www.youtube.com/watch?v=sUd7EsTzsMQ)
-- [QDK Tutorials: Running SCF Calculations with QDK Chemistry](https://www.youtube.com/watch?v=-l4wx-_tRCk)
 <!-- YOUTUBEAPPMOD:END -->
 
 
