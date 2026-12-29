@@ -44,11 +44,11 @@ We hope that these resources will help you innovate and address the real-world n
  ### 📺 Latest YouTube Videos
     
 <!-- YOUTUBEPOWER:START -->
+- [From citizen developer to building agents at scale | Jhonatan Giraldo | EP04 | Meet the Maker](https://www.youtube.com/watch?v=8a3jhQKTtC0)
 - [Building for impact with #PowerPlatform!](https://www.youtube.com/shorts/ciyCWy0kFjc)
 - [Building for impact with Power Platform | Geoff Ross | EP03 | Meet the Maker](https://www.youtube.com/watch?v=c4XR1iOJtZA)
 - [How admins can point #Microsoft makers to the right resources](https://www.youtube.com/shorts/TFn84UyKwrQ)
 - [How the agent review pane surfaces agent issues](https://www.youtube.com/shorts/SUuB3itVB6o)
-- [From brand manager to agent builder in 45 days | Amalia Howard | EP03 | Meet the Maker](https://www.youtube.com/watch?v=oLNzS65eCH4)
 <!-- YOUTUBEPOWER:END -->
 
 ##  Featured Content for Github
